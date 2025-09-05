@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+nav{
+    background-color: #19242F;
+    display: flex;
+    color: white;
+    padding: 30px;
+    align-items: center;
+    gap: 30px;
+}
+
+a{
+    color: white;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    font-size: 2rem;
+}
